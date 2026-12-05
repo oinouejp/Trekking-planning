@@ -8,10 +8,8 @@
 計画を立てる際にお役に立てばうれしいです。
 
 更新履歴：
-
-v1.00 初期バージョン
-
-v1.02 条件付き書式を追加
+- v1.00 初期バージョン
+- v1.02 条件付き書式を追加
 
 <img width="1226" height="1100" alt="image" src="https://github.com/user-attachments/assets/2b98bb6d-8b77-4217-9807-f02e469be5c8" />
 
