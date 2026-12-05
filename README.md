@@ -7,4 +7,5 @@
 のおおよその値を把握するために作成したものです。
 計画を立てる際にお役に立てばうれしいです。
 
-<img width="1085" height="1101" alt="登山計画検討シート" src="https://github.com/user-attachments/assets/73ad560f-fde5-42db-ad82-796c3463dba7" />
+<img width="1228" height="1096" alt="image" src="https://github.com/user-attachments/assets/520988c7-25dd-4ed9-8afa-521f74952d45" />
+
