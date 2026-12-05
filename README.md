@@ -7,5 +7,6 @@
 のおおよその値を把握するために作成したものです。
 計画を立てる際にお役に立てばうれしいです。
 
-<img width="1228" height="1096" alt="image" src="https://github.com/user-attachments/assets/520988c7-25dd-4ed9-8afa-521f74952d45" />
+<img width="1226" height="1100" alt="image" src="https://github.com/user-attachments/assets/2b98bb6d-8b77-4217-9807-f02e469be5c8" />
+
 
