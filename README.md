@@ -7,7 +7,7 @@
 のおおよその値を把握するために作成したものです。
 計画を立てる際にお役に立てばうれしいです。
 
-<img width="1255" height="1134" alt="image" src="https://github.com/user-attachments/assets/e1a269c7-6e39-4b03-a916-9f939f67dde6" />
+<img width="1255" height="1149" alt="image" src="https://github.com/user-attachments/assets/ece537a8-477c-477d-ba09-901a77b1e7cb" />
 
 更新履歴：
 - v1.00　初期バージョン
